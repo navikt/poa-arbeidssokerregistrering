@@ -58,7 +58,7 @@
         "husky": "9.1.7",
         "jsdom": "31.0.1",
         "knip": "6.48.0",
-        "lint-staged": "17.6.1",
+        "lint-staged": "17.6.2",
         "msw": "3.0.7",
         "msw-storybook-addon": "3.0.3",
         "pino-pretty": "13.2.0",
