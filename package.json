@@ -2,6 +2,9 @@
     "name": "poa-arbeidssokerregistrering",
     "private": true,
     "packageManager": "pnpm@11.29.0",
+    "browserslist": [
+        "extends @navikt/browserslist-config-public"
+    ],
     "scripts": {
         "biome:migrate": "biome migrate --write",
         "dev": "next dev | pino-pretty",
@@ -47,6 +50,7 @@
     "devDependencies": {
         "@axe-core/playwright": "4.14.0",
         "@biomejs/biome": "2.6.8",
+        "@navikt/browserslist-config-public": "1.0.1",
         "@playwright/test": "1.65.1",
         "@storybook/addon-a11y": "10.6.8",
         "@storybook/nextjs": "10.6.8",
