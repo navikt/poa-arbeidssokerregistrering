@@ -54,7 +54,7 @@
         "@playwright/test": "1.65.1",
         "@storybook/addon-a11y": "10.6.9",
         "@storybook/nextjs": "10.6.9",
-        "@testing-library/jest-dom": "7.0.1",
+        "@testing-library/jest-dom": "8.0.0",
         "@types/lodash": "4.17.27",
         "@types/node": "26.6.6",
         "@types/react": "19.3.0",
