@@ -52,7 +52,8 @@
             "!test-results",
             "!playwright-report",
             "!storybook-static",
-            "!public/mockServiceWorker.js"
+            "!public/mockServiceWorker.js",
+            "!*.yaml"
         ]
     }
 }
