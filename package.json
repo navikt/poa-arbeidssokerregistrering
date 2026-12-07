@@ -61,7 +61,7 @@
         "@vitejs/plugin-react": "6.3.0",
         "husky": "9.1.7",
         "jsdom": "31.0.1",
-        "knip": "6.48.0",
+        "knip": "6.49.0",
         "lint-staged": "17.6.2",
         "msw": "3.0.8",
         "msw-storybook-addon": "3.0.3",
