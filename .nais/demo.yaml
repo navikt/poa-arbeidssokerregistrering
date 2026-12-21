@@ -66,7 +66,7 @@ spec:
     outbound:
       rules:
         - application: nav-dekoratoren
-          namespace: personbruker
+          namespace: navno
       external:
         - host: arbeidsplassen.nav.no
         - host: arbeid.ekstern.dev.nav.no
