@@ -100,7 +100,7 @@ spec:
         - application: paw-arbeidssoekerregisteret-api-oppslag-v2
         - application: aia-backend
         - application: nav-dekoratoren
-          namespace: navno
+          namespace: personbruker
         - application: pam-ontologi
           namespace: teampam
         - application: aareg-services-nais
