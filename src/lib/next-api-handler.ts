@@ -24,10 +24,7 @@ export const OPPSLAG_V2_CLIENT_ID = `${process.env.NAIS_CLUSTER_NAME}:paw:paw-ar
 const AAREG_CLIENT_ID = `${process.env.AAREG_CLUSTER}:arbeidsforhold:${process.env.AAREG_APPNAME}`;
 
 export type ClientIds =
-    | typeof AIA_BACKEND_CLIENT_ID
-    | typeof AAREG_CLIENT_ID
-    | typeof INNGANG_CLIENT_ID
-    | typeof OPPSLAG_V2_CLIENT_ID;
+    typeof AIA_BACKEND_CLIENT_ID | typeof AAREG_CLIENT_ID | typeof INNGANG_CLIENT_ID | typeof OPPSLAG_V2_CLIENT_ID;
 
 const brukerMock = process.env.NEXT_PUBLIC_ENABLE_MOCK === 'enabled';
 export function proxyRequestWithAuth(
