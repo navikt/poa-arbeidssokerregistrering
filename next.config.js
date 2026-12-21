@@ -12,8 +12,13 @@ const appSecurityPolicy = {
     'connect-src': ["'self'", '*.nav.no', '*.labs.nais.no'],
 };
 
+// Playwright kjører `next dev`. Dev Tools-merket injiserer inline-stiler som CSP-en blokkerer,
+// og innhold uten stiler gir falsk horisontal overflow i UU-testene. Gjelder bare E2E-kjøringer.
+const erE2eKjoring = process.env.UU_TEST === '1' || process.env.UU_DEKORATOR_SMOKE === '1';
+
 const nextConfig = {
     allowedDevOrigins: ['127.0.0.1'],
+    ...(erE2eKjoring && { devIndicators: false }),
     experimental: {
         optimizePackageImports: ['@navikt/ds-react', '@navikt/aksel-icons'],
     },
