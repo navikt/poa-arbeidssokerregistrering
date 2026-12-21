@@ -32,7 +32,7 @@
         "@navikt/arbeidssokerregisteret-utils": "4.0.0",
         "@navikt/ds-css": "8.24.0",
         "@navikt/ds-react": "8.24.0",
-        "@navikt/nav-dekoratoren-moduler": "5.0.0",
+        "@navikt/nav-dekoratoren-moduler": "4.6.1",
         "@navikt/next-logger": "5.0.2",
         "@navikt/oasis": "4.2.3",
         "@unleash/nextjs": "1.6.7",
