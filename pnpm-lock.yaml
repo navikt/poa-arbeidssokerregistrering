@@ -45,10 +45,10 @@ importers:
         version: 8.24.0
       '@navikt/ds-react':
         specifier: 8.24.0
-        version: 8.24.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 8.24.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/nav-dekoratoren-moduler':
         specifier: 4.6.1
-        version: 4.6.1(html-react-parser@6.1.12(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
+        version: 4.6.1(html-react-parser@6.1.12(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
       '@navikt/next-logger':
         specifier: 5.0.2
         version: 5.0.2(next@16.5.1(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(pino@10.4.0)
@@ -63,7 +63,7 @@ importers:
         version: 6.4.0
       html-react-parser:
         specifier: 6.1.12
-        version: 6.1.12(@types/react@19.3.3)(react@19.3.1)
+        version: 6.1.12(@types/react@19.3.4)(react@19.3.1)
       jose:
         specifier: 6.3.1
         version: 6.3.1
@@ -103,10 +103,10 @@ importers:
         version: 1.66.0
       '@storybook/addon-a11y':
         specifier: 11.0.5
-        version: 11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
+        version: 11.0.5(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
       '@storybook/nextjs':
         specifier: 11.0.5
-        version: 11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.3)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(next@16.5.1(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(supports-color@8.1.1)(type-fest@2.19.0)(typescript@7.0.2)(webpack-hot-middleware@2.26.1)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
+        version: 11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.4)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(next@16.5.1(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(supports-color@8.1.1)(type-fest@2.19.0)(typescript@7.0.2)(webpack-hot-middleware@2.26.1)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
       '@testing-library/jest-dom':
         specifier: 8.0.0
         version: 8.0.0(@testing-library/dom@10.4.2)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(jsdom@31.3.0)(msw@3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
@@ -117,8 +117,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       '@types/react':
-        specifier: 19.3.3
-        version: 19.3.3
+        specifier: 19.3.4
+        version: 19.3.4
       '@vitejs/plugin-react':
         specifier: 6.3.1
         version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
@@ -139,7 +139,7 @@ importers:
         version: 3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       msw-storybook-addon:
         specifier: 3.0.3
-        version: 3.0.3(msw@3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
+        version: 3.0.3(msw@3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
       pino-pretty:
         specifier: 13.2.0
         version: 13.2.0
@@ -148,7 +148,7 @@ importers:
         version: 8.5.15
       storybook:
         specifier: 11.0.5
-        version: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+        version: 11.0.5(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -2412,8 +2412,8 @@ packages:
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
-  '@types/react@19.3.3':
-    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/resolve@1.20.6':
     resolution: {integrity: sha512-A4STmOXPhMUtHH+S6ymgE2GiBSMqf4oTvcQZMcHzokuTLVYzXTB8ttjcgxOVaAp2lGwEdzZ0J+cRbbeevQj1UQ==}
@@ -6339,25 +6339,25 @@ snapshots:
 
   '@navikt/ds-css@8.24.0': {}
 
-  '@navikt/ds-react@8.24.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@navikt/ds-react@8.24.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@floating-ui/react': 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@floating-ui/react-dom': 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/aksel-icons': 8.24.0
       '@navikt/ds-tokens': 8.24.0
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
       date-fns: 4.4.0
       react: 19.3.1
-      react-day-picker: 10.0.2(@types/react@19.3.3)(react@19.3.1)
+      react-day-picker: 10.0.2(@types/react@19.3.4)(react@19.3.1)
       react-dom: 19.3.1(react@19.3.1)
 
   '@navikt/ds-tokens@8.24.0': {}
 
-  '@navikt/nav-dekoratoren-moduler@4.6.1(html-react-parser@6.1.12(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)':
+  '@navikt/nav-dekoratoren-moduler@4.6.1(html-react-parser@6.1.12(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@navikt/analytics-types': 0.0.9
       csp-header: 6.4.0
-      html-react-parser: 6.1.12(@types/react@19.3.3)(react@19.3.1)
+      html-react-parser: 6.1.12(@types/react@19.3.4)(react@19.3.1)
       js-cookie: 3.0.7
       react: 19.3.1
 
@@ -6848,14 +6848,14 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@storybook/addon-a11y@11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))':
+  '@storybook/addon-a11y@11.0.5(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))':
     dependencies:
       axe-core: 4.14.1
-      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.4)(react@19.3.1)
 
-  '@storybook/builder-webpack5@11.0.5(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)':
+  '@storybook/builder-webpack5@11.0.5(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)':
     dependencies:
-      '@storybook/core-webpack': 11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
+      '@storybook/core-webpack': 11.0.5(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
       case-sensitive-paths-webpack-plugin: 2.4.0
       cjs-module-lexer: 1.4.3
       css-loader: 7.1.5(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
@@ -6864,7 +6864,7 @@ snapshots:
       html-webpack-plugin: 5.6.8(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
       magic-string: 1.4.5
       semver: 7.8.6
-      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.4)(react@19.3.1)
       style-loader: 4.0.0(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
       terser-webpack-plugin: 5.6.1(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
       webpack: 5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.12))
@@ -6895,9 +6895,9 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@storybook/core-webpack@11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))':
+  '@storybook/core-webpack@11.0.5(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))':
     dependencies:
-      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.4)(react@19.3.1)
       ts-dedent: 2.3.0
 
   '@storybook/global@5.0.0': {}
@@ -6906,7 +6906,7 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  ? '@storybook/nextjs@11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.3)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(next@16.5.1(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(supports-color@8.1.1)(type-fest@2.19.0)(typescript@7.0.2)(webpack-hot-middleware@2.26.1)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))'
+  ? '@storybook/nextjs@11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.4)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(next@16.5.1(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(supports-color@8.1.1)(type-fest@2.19.0)(typescript@7.0.2)(webpack-hot-middleware@2.26.1)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))'
   : dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/plugin-syntax-bigint': 7.8.3(@babel/core@7.29.7(supports-color@8.1.1))
@@ -6922,9 +6922,9 @@ snapshots:
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/runtime': 7.29.7
       '@pmmmwh/react-refresh-webpack-plugin': 0.5.17(react-refresh@0.14.2)(type-fest@2.19.0)(webpack-hot-middleware@2.26.1)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
-      '@storybook/builder-webpack5': 11.0.5(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)
-      '@storybook/preset-react-webpack': 11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.3)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)
-      '@storybook/react': 11.0.5(@types/react@19.3.3)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)
+      '@storybook/builder-webpack5': 11.0.5(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)
+      '@storybook/preset-react-webpack': 11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.4)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)
+      '@storybook/react': 11.0.5(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)
       '@types/semver': 7.8.0
       babel-loader: 9.2.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
       browserify-zlib: 0.2.0
@@ -6943,7 +6943,7 @@ snapshots:
       resolve-url-loader: 5.0.0
       sass-loader: 16.0.8(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
       semver: 7.8.6
-      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.4)(react@19.3.1)
       stream-browserify: 3.0.0
       style-loader: 3.3.4(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
       styled-jsx: 5.1.7(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.1)
@@ -6953,7 +6953,7 @@ snapshots:
       util: 0.12.5
     optionalDependencies:
       '@storybook/react-docgen-typescript-plugin': 1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12)))
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
       react-docgen: 8.0.3(supports-color@8.1.1)
       react-docgen-typescript: 2.4.0(typescript@7.0.2)
       webpack: 5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))
@@ -6989,13 +6989,13 @@ snapshots:
       - webpack-hot-middleware
       - webpack-plugin-serve
 
-  '@storybook/preset-react-webpack@11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.3)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)':
+  '@storybook/preset-react-webpack@11.0.5(@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@7.0.2)(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))))(@types/react@19.3.4)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sharp@0.35.6(@types/node@26.6.12))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)':
     dependencies:
-      '@storybook/core-webpack': 11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
-      '@storybook/react': 11.0.5(@types/react@19.3.3)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)
+      '@storybook/core-webpack': 11.0.5(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
+      '@storybook/react': 11.0.5(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.4)(react@19.3.1)
       typescript: 7.0.2
       webpack: 5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.12))
     optionalDependencies:
@@ -7038,14 +7038,14 @@ snapshots:
       - supports-color
     optional: true
 
-  '@storybook/react@11.0.5(@types/react@19.3.3)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)':
+  '@storybook/react@11.0.5(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@7.0.2))(react-docgen@8.0.3(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@7.0.2)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.4)(react@19.3.1)
       typescript: 7.0.2
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
       react-docgen: 8.0.3(supports-color@8.1.1)
       react-docgen-typescript: 2.4.0(typescript@7.0.2)
 
@@ -7138,7 +7138,7 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react@19.3.3':
+  '@types/react@19.3.4':
     dependencies:
       csstype: 3.2.3
 
@@ -8082,7 +8082,7 @@ snapshots:
       relateurl: 0.2.7
       terser: 5.51.2
 
-  html-react-parser@6.1.12(@types/react@19.3.3)(react@19.3.1):
+  html-react-parser@6.1.12(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       domhandler: 6.0.1
       html-dom-parser: 8.1.0
@@ -8090,7 +8090,7 @@ snapshots:
       react-property: 2.0.2
       style-to-js: 2.0.2
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   html-webpack-plugin@5.6.8(webpack@5.111.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.15)(sharp@0.35.6(@types/node@26.6.12))):
     dependencies:
@@ -8539,10 +8539,10 @@ snapshots:
 
   ms@2.1.3: {}
 
-  msw-storybook-addon@3.0.3(msw@3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1)):
+  msw-storybook-addon@3.0.3(msw@3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1)):
     dependencies:
       msw: 3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
+      storybook: 11.0.5(@types/react@19.3.4)(react@19.3.1)
 
   msw@3.0.10(@types/node@26.6.12)(graphql@16.14.2)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
@@ -8981,13 +8981,13 @@ snapshots:
 
   re2js@1.3.3: {}
 
-  react-day-picker@10.0.2(@types/react@19.3.3)(react@19.3.1):
+  react-day-picker@10.0.2(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@date-fns/tz': 1.5.0
       date-fns: 4.4.0
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   react-docgen-typescript@2.4.0(typescript@7.0.2):
     dependencies:
@@ -9274,7 +9274,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  storybook@11.0.5(@types/react@19.3.3)(react@19.3.1):
+  storybook@11.0.5(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.1.0(react@19.3.1)
@@ -9282,7 +9282,7 @@ snapshots:
       oxc-parser: 0.155.0
       oxc-resolver: 11.21.2
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react
 
